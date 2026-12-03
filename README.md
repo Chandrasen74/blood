@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/blood/  
 **Repository:** https://github.com/Chandrasen74/blood
 
+![Demo GIF of blood](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of blood](screenshot.png)
+
+
+</details>
 
 ## Overview
 `blood` is a HTML project.
