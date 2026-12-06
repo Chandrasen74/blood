@@ -570,14 +570,15 @@
         const profiles = ["Sarla", "Radhakant", "Chandrakant", "Kanchan"];
 
         // --- Firebase Initialization ---
-        // YOUR ACTUAL FIREBASE CONFIGURATION - REPLACE THE VALUES BELOW
+        // Supply the Firebase web configuration locally or through your secure
+        // deployment workflow. Do not commit real project configuration here.
         const firebaseConfig = {
-            apiKey: "AIzaSyDzq7jnBHC5bydS5W6tlMBvcDmF6mV3SFI",
-            authDomain: "blood-6c59b.firebaseapp.com",
-            projectId: "blood-6c59b",
-            storageBucket: "blood-6c59b.appspot.com",
-            messagingSenderId: "708202672802",
-            appId: "1:708202672802:web:YOUR_WEB_APP_ID_HASH" // You might get a specific web app ID hash from Firebase
+            apiKey: "<REPLACE_WITH_LOCAL_FIREBASE_API_KEY>",
+            authDomain: "<REPLACE_WITH_LOCAL_FIREBASE_AUTH_DOMAIN>",
+            projectId: "<REPLACE_WITH_LOCAL_FIREBASE_PROJECT_ID>",
+            storageBucket: "<REPLACE_WITH_LOCAL_FIREBASE_STORAGE_BUCKET>",
+            messagingSenderId: "<REPLACE_WITH_LOCAL_FIREBASE_MESSAGING_SENDER_ID>",
+            appId: "<REPLACE_WITH_LOCAL_FIREBASE_APP_ID>"
         };
 
         // Using projectId as a simple app ID for local context
